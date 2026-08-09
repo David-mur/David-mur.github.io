@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Mur - Portfolio</title>
+    <!-- Cargamos Bootstrap para el diseño exacto estilo Zuluaga -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; background-color: #f8f9fa; }
+        .sidebar { background-color: #ffffff; min-height: 100vh; border-right: 1px solid #dee2e6; padding: 2rem; }
+        .content { padding: 3rem; }
+        .nav-link { color: #495057; font-weight: 500; }
+        .nav-link:hover { color: #0d6efd; }
+        .tech-badge { background-color: #e9ecef; color: #495057; border: 1px solid #ced4da; margin-right: 0.5rem; margin-bottom: 0.5rem; }
+    </style>
+</head>
+<body>
+
+<div class="container-fluid">
+    <div class="row">
+        <!-- MENÚ LATERAL IZQUIERDO -->
+        <div class="col-md-3 sidebar d-flex flex-column align-items-center text-center">
+            <div class="mb-4">
+                <!-- Puedes cambiar esta URL después por tu foto real -->
+                <div class="bg-secondary rounded-circle mb-3 mx-auto" style="width: 150px; height: 150px; opacity: 0.2;"></div>
+                <h3 class="fw-bold">David Mur</h3>
+                <p class="text-muted small">Astrophysics @UdeA<br>Data Science @Coderhouse</p>
+            </div>
+            <hr class="w-100">
+            <ul class="nav flex-column text-start w-100 px-3">
+                <li class="nav-item"><a class="nav-link active" href="#about">About Me</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Tech Stack & Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects WIP</a></li>
+            </ul>
+            <hr class="w-100 mt-auto">
+            <div class="small text-muted">
+                <a href="https://linkedin.com" target="_blank" class="text-decoration-none me-2">LinkedIn</a> | 
+                <a href="mailto:tu-correo@email.com" class="text-decoration-none ms-2">Email</a>
+            </div>
+        </div>
+
+        <!-- CONTENIDO PRINCIPAL DERECHO -->
+        <div class="col-md-9 content">
+            <section id="about" class="mb-5">
+                <h1 class="display-5 fw-bold text-dark mb-4">Astrophysicist & Data Scientist WIP</h1>
+                <p class="lead text-secondary">
+                    Currently navigating the intersection of fundamental science and advanced analytics. As an Astrophysics student at Universidad de Antioquia and a Data Science trainee at Coderhouse, I leverage a strong mathematical and complex problem-solving background to extract deep insights from large volumes of data.
+                </p>
+            </section>
+
+            <hr class="my-5">
+
+            <section id="skills" class="mb-5">
+                <h3 class="fw-bold text-dark mb-4">⚙️ Tech Stack & Core Skills</h3>
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <h5 class="fw-bold text-primary">Tools & Frameworks</h5>
+                        <span class="badge tech-badge p-2">Python (Jupyter)</span>
+                        <span class="badge tech-badge p-2">SQL Server</span>
+                        <span class="badge tech-badge p-2">Power BI</span>
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <h5 class="fw-bold text-primary">Data Science Specialization</h5>
+                        <span class="badge tech-badge p-2">Machine Learning</span>
+                        <span class="badge tech-badge p-2">Deep Learning</span>
+                        <span class="badge tech-badge p-2">Natural Language Processing (NLP)</span>
+                    </div>
+                </div>
+            </section>
+
+            <hr class="my-5">
+
+            <section id="projects">
+                <h3 class="fw-bold text-dark mb-4">🚀 Projects (Work In Progress)</h3>
+                <div class="card card-body mb-3 border-light shadow-sm">
+                    <h5 class="fw-bold">Coming Soon...</h5>
+                    <p class="text-muted mb-0">Here I will host data science models applied to astrophysical datasets and business problems.</p>
+                </div>
+            </section>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
